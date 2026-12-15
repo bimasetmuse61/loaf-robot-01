@@ -258,6 +258,10 @@ def scene():
     outlined_ellipse(782, 238, 74, 58, (206, 128, 52), 0.5, 7)
     ellipse(776, 230, 60, 44, (226, 156, 70), 0.5)
     ellipse(806, 282, 30, 40, (206, 128, 52), 0.2)    # drip about to fall
+    ellipse(812, 330, 17, 30, (206, 128, 52), 0.12)   # stretching further...
+    circle(816, 376, 12, (226, 156, 70))              # ...and a blob lets go
+    curve([(848, 300), (884, 316), (898, 348)], 6, (146, 84, 52))  # wobble arc
+    curve([(862, 272), (904, 288), (922, 322)], 6, (146, 84, 52))
     # scoring slashes, pale and proud
     for sx, sy in ((356, 138), (472, 116), (588, 106), (692, 116)):
         curve([(sx - 52, sy + 26), (sx, sy - 22), (sx + 56, sy + 18)],
@@ -267,6 +271,10 @@ def scene():
     flour_blob(392, 104, 26)                          # flour dusting on crust
     flour_blob(620, 84, 20)
     flour_blob(516, 168, 16)
+    # fresh-from-the-oven steam curls rising off the crust
+    for sx in (392, 512, 632):
+        curve([(sx, 78), (sx - 26, 48), (sx + 4, 18)], 9, (255, 250, 238))
+        curve([(sx, 78), (sx - 26, 48), (sx + 4, 18)], 4, (250, 228, 196))
 
     # mitten hands gripping the board ends, over the top
     for hx, hy in ((158, 282), (884, 208)):
